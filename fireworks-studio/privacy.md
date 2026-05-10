@@ -2,7 +2,7 @@
 
 **Effective Date:** May 9, 2026  
 **Developer:** Stephen Readout  
-**Contact:** [your support email here]
+**Contact:** pleased.exist-7u@icloud.com
 
 ---
 
